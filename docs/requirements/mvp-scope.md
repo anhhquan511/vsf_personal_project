@@ -1,6 +1,6 @@
-# SimOffice · Phạm vi MVP 14 ngày
+# WorkSim · Phạm vi MVP 14 ngày
 
-**Mục tiêu demo** — Một sinh viên hoàn thành [BE-101](../research/skill-simulator/03-scenario.md), hiểu ảnh hưởng của một giả định nghiệp vụ và nhìn thấy bằng chứng trong lần nộp của mình. Thời gian dự kiến 20–30 phút mỗi phiên.
+**Mục tiêu demo** — Một sinh viên hoàn thành [BE-101](../research/worksim/03-scenario.md), hiểu ảnh hưởng của một giả định nghiệp vụ và nhìn thấy bằng chứng trong lần nộp của mình. Thời gian dự kiến 20–30 phút mỗi phiên.
 
 ## Phạm vi và tiêu chí nghiệm thu
 
@@ -29,7 +29,7 @@
 | 3–5 | Chạy trọn luồng một ticket bằng giao diện đơn giản và AI giả lập. |
 | 6–8 | Tích hợp BA, Tech Lead, lưu bằng chứng, xử lý lỗi và thử lại. |
 | 9–10 | Bổ sung nhánh sửa bài, so sánh phiên bản và báo cáo. |
-| 11–12 | Test tình huống biên, thử với người học và ghi số liệu theo [kế hoạch](../research/skill-simulator/04-validation.md). |
+| 11–12 | Test tình huống biên, thử với người học và ghi số liệu theo [kế hoạch](../research/worksim/04-validation.md). |
 | 13–14 | Sửa lỗi, kiểm thử lại, ghi hạn chế, chuẩn bị demo và hướng dẫn chạy. |
 
 Nếu chậm tiến độ, giữ một màn hình có ticket, hội thoại, bài nộp và phản hồi. Không cắt bộ quy tắc, bằng chứng hoặc vòng sửa bài vì đó là phần kiểm chứng giá trị của dự án.

@@ -2,7 +2,7 @@
 
 > Nghiên cứu nhu cầu và khả năng triển khai tại VinSmart Future
 
-Đề xuất thử nghiệm cho Khối Phần mềm dùng chung  •  19/12/2026
+Đề xuất thử nghiệm cho Khối Phần mềm dùng chung  •  20/12/2026
 
 ## Quyết định đề xuất
 

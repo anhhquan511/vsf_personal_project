@@ -1,7 +1,6 @@
 # 02 · Đối chiếu thị trường và giả thuyết khác biệt
 
-**Ngày tra cứu 20/12/2026.** Dựa trên trang công khai của nhà cung cấp. Chưa tạo tài khoản chạy thử, mua dịch vụ hoặc kiểm định hiệu quả học tập. Không suy ra sản phẩm thiếu tính năng chỉ vì trang giới thiệu không đề cập.
-
+**Ngày tra cứu 20/12/2026.** Dựa trên trang công khai của nhà cung cấp.
 | Nguồn | Trải nghiệm được mô tả | Tác động đến thiết kế |
 |---|---|---|
 | [Kadra](https://kadrahq.com/) | Làm việc trong nhóm kỹ thuật AI, nhận ticket, mở pull request trên GitHub và được review. Hệ thống ghi nhận cả standup và tổng kết sprint. | Đối chiếu gần nhất. Một bảng task kèm hội thoại và review đã có tiền lệ. |
